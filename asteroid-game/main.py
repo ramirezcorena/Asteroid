@@ -51,7 +51,6 @@ def main():
                 print("Game Over!")
                 sys.exit()
 
-
         screen.fill("black")
 
         for dw in drawable:
