@@ -1,6 +1,7 @@
 import sys
 
 import pygame
+from pygame.examples.aliens import Shot
 from pygame.time import Clock
 
 from constants import *
@@ -22,10 +23,12 @@ def main():
 
     updatable, drawable = pygame.sprite.Group(), pygame.sprite.Group()
     asteroids = pygame.sprite.Group()
+    shots = pygame.sprite.Group()
 
 
     Player.containers = (updatable, drawable)
     Asteroid.containers = (asteroids, updatable, drawable)
+    Shot.containers = (shots, updatable, drawable)
     AsteroidField.containers = (updatable,)
     player = Player(x=SCREEN_WIDTH / 2, y=SCREEN_HEIGHT / 2)
     asteroid_field = AsteroidField()
